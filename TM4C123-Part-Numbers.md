@@ -1,6 +1,6 @@
 TM4C part numbers are generally in this format: TM4C123ab6cd
 
-If a is one of:
+If a is in the set of:
 * ABFG => PWM, QEI and 2x CAN
 * 012367 => no QEI, no PWM and 1x CAN
 * FG67 => USB OTG
@@ -13,7 +13,7 @@ If b is:
 * E => 128 KiB Flash
 * H => 256 KiB Flash
 
-If c is:
+If c is equal to the string:
 * ZRB => 157 BGA
 * PM => 64 LQFP
 * PZ => 100 LQFP
