@@ -1,3 +1,3 @@
 Welcome to the Neotron-32-Hardware wiki!
 
-* [[TI Part Numbers]]
+* [[TM4C123 Part Numbers]]
